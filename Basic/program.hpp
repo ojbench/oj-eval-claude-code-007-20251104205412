@@ -12,6 +12,7 @@
 #include <vector>
 #include <set>
 #include <unordered_map>
+#include <map>
 #include "statement.hpp"
 
 
@@ -144,9 +145,9 @@ public:
     //todo
 
 private:
-
-    // Fill this in with whatever types and instance variables you need
-    //todo
+    // Maintain insertion-ordered source by numeric line number, but preserve original text
+    std::map<int, std::string> sourceLines;              // numeric line -> full source text (including line number formatting)
+    std::map<int, Statement*> parsed;                    // numeric line -> parsed statement (owned)
 };
 
 #endif

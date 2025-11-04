@@ -18,4 +18,3 @@ Statement::Statement() = default;
 
 Statement::~Statement() = default;
 
-//todo
